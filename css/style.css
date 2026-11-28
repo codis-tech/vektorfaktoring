@@ -208,6 +208,13 @@ h6,
     }
 }
 
+.page-header-cont {
+    padding-top: 12rem;
+    padding-bottom: 6rem;
+    background: url(../img/header-cont.jpg) top left no-repeat;
+    background-size: cover;
+}
+
 .page-header {
     padding-top: 12rem;
     padding-bottom: 6rem;
